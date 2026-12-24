@@ -1,0 +1,16 @@
+node_modules
+dist
+public/wasm
+.vercel
+.DS_Store
+*.log
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pkl
+*.db
+dataset/
+known_faces/
+attendance.csv

@@ -1,0 +1,9 @@
+{
+  "rewrites": [{ "source": "/((?!assets/|models/|wasm/|students/).*)", "destination": "/index.html" }],
+  "headers": [
+    {
+      "source": "/(models|wasm)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+    }
+  ]
+}
